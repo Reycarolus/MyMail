@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <item
+            android:id="@+id/it_inbox"
+            android:icon="@drawable/inbox_24dp"
+            android:title="Inbox"/>
+
+        <item
+            android:id="@+id/it_outbox"
+            android:icon="@drawable/outbox_alt_24dp"
+            android:title="Outbox"/>
+
+        <item
+            android:id="@+id/it_trash"
+            android:icon="@drawable/delete_24dp"
+            android:title="Trash"/>
+
+        <item
+            android:id="@+id/it_spam"
+            android:icon="@drawable/error_24d"
+            android:title="Spam"/>
+    </group>
+</menu>
